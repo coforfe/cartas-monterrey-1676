@@ -1,0 +1,26 @@
+# Protocol, written before the cipher was copied (1 January 2027)
+
+## The letters
+Two letters of the Count of Monterrey to the Duke of Villahermosa, BNE Mss/2413 (volume 6 of the letters to Villahermosa; BNE Digital viewer id 8031b9ef-a852-409e-a9be-e8a85a62a894, licence CC BY 4.0 on the record):
+- **Salamanca, 6 April 1676**, f. 147r-v (image 153 right, and the next image): opening in clear, then cipher. Inventario VII, Mss/2413 no. 40. Its translation of the time is looked for in the folios before it.
+- **Loeches, 18 November 1676**, f. 252r-v (images 257 right and 258 left): opening in clear, then cipher. Inventario VII, Mss/2413 no. 70; its translation is no. 68, f. 248r-v (image 253 right and the next).
+
+## What was seen before this protocol
+- The first lines of the cipher of both letters, enough to see that they are in the cipher of Cyphersolver's `monterrey1675` (z = que, on, te, em, im, bez, 194, 46, 68), and not in an all-number cipher.
+- The first twelve lines of the translation of 18 November (f. 248r), down to «por dos razones llega». Nothing of the translation of 6 April.
+
+## The key under test
+Cyphersolver `targets/monterrey1675/verification/key_v6.tsv` (288 entries; the key of the folder's counted readings), read with `gh api` from branch main at 7fd167d on 1 January 2027. SHA-256 c1727bff8969c8996180839a73a5863f057e015a7d764952662ffb89802a082a. It was built by Daniel Bourdeau's agents from letters of 1675 in Mss/2408, 2410 and 2414, with Andrew Beling's witnesses and Brice Dudout's lead. **Neither of these two letters was used to build it** (the folder says no held-out pair of this system was found after 1675). It is not changed before the test.
+
+## Plan
+1. Copy the cipher of both letters by shape (`transcripcion/cifra_0406.txt`, `cifra_1118.txt`) and commit them before reading the translations' cipher part.
+2. Copy the translations (`transcripcion/traduccion_0406.txt`, `traduccion_1118.txt`) and commit them.
+3. **Held-out test of key v6** on each letter, as it stands.
+4. Then read each letter whole: key v6 plus the values the translations give, each with its place and reason, in a table apart (`analisis/valores_nuevos.tsv`).
+
+## Held-out test
+- Only the cipher part of each letter, against the matching part of its translation.
+- Both texts normalised as in github.com/coforfe/carta-briceno-1647: lower case, no accents; u=v, i=j=y; h dropped; ç=z; double letters made single; spaces and punctuation dropped. A sign with no value in key v6, or a null, gives nothing.
+- Measure: letters of the translation's cipher part matched in order by the key's output (`difflib.SequenceMatcher`, autojunk off, sum of matching blocks), divided by the letters of the translation's cipher part.
+- **Control:** the values of key v6 shuffled among its signs, 200 times, seed 1676.
+- **Pass:** at least 0.80 and above every shuffled key. **Refuted:** under 0.60, or not above the best shuffled key. **In between:** weak. Each letter is scored apart; neither score is changed afterwards.
