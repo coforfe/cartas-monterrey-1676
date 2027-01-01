@@ -10,6 +10,7 @@
 
 **Loeches, 18 November 1676: done.**
 - **Checked.** Key v6 of `monterrey1675`, unchanged, deciphers the letter and matches its translation of the time (f. 248r) in **0.835** of the letters (0.826 on the copy made before the translation was read). The best of 200 shuffled keys reaches 0.335. The rule, written beforehand: pass at 0.80 and above every shuffled key. **Passed** ([test](resultados/prueba_1118.md)).
+- Cyphersolver notice: [no. 5971](https://github.com/dbourdeau/cyphersolver/issues/5971).
 - The `monterrey1675` folder said no translated letter was left unused for such a test. This letter was not used to build the key.
 - **Two new values** for the key, each at one place ([table](analisis/valores_nuevos.tsv)): *bez* = continúa and *150* = noticia. 150 was on that folder's list of codes with no value.
 - At two places the cipher says something other than the translation of the time: «el mayor: la una por lo que interesa…», where the translation has «el mayor mal», and «al servicio de V.E., sin embargo con la l[…]», which the translation leaves out. Details in the [reading](resultados/lectura_1118.md).

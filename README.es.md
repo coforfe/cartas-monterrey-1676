@@ -10,6 +10,7 @@
 
 **Loeches, 18 de noviembre de 1676: hecho.**
 - **Comprobado.** La clave v6 de `monterrey1675`, sin cambiarla, descifra la carta y coincide con su traducción de la época (f. 248r) en **0,835** de las letras (0,826 en la copia anterior a leer la traducción). El mejor de 200 claves barajadas llega a 0,335. La regla, escrita antes: aprobar con 0,80 y por encima de todas las barajadas. **Aprobada** ([prueba](resultados/prueba_1118.md)).
+- Aviso a Cyphersolver: [n.º 5971](https://github.com/dbourdeau/cyphersolver/issues/5971).
 - La carpeta `monterrey1675` decía que no quedaba ninguna carta con traducción sin usar para una prueba así. Esta carta no se usó para hacer la clave.
 - **Dos valores nuevos** para la clave, cada uno en un sitio ([tabla](analisis/valores_nuevos.tsv)): *bez* = continúa y *150* = noticia. 150 estaba en la lista de códigos sin valor de esa carpeta.
 - La cifra dice en dos sitios algo distinto de la traducción de la época: «el mayor: la una por lo que interesa…», donde la traducción pone «el mayor mal», y «al servicio de V.E., sin embargo con la l[…]», que la traducción se salta. Detalle en la [lectura](resultados/lectura_1118.md).
