@@ -27,3 +27,8 @@ Cyphersolver `targets/monterrey1675/verification/key_v6.tsv` (288 entries; the k
 
 ## Change of order (1 January 2027, before any translation's cipher part was read)
 The cipher of 6 April 1676 runs to about 54 lines (f. 147r-v), more than was seen at first. The letter of 18 November is done first and whole (copy, translation, test, reading), and 6 April after it. Key v6 is not ours and is not changed, so reading one translation cannot bias the copy of the other letter's cipher. Everything else stays as written.
+
+## Names of signs and the key's own rules (1 January 2027, written before the test is run)
+- Key v6 is applied with the rules of its folder's `scripts/prepare_keyv6.py` and `judge.py`: the repeat sign N stands for the group before it (not after a named sign); a code word that has a primed stem in the key (bex', 133' …) is read as the stem when a vowel sign follows (+ = i, #dcross = o, #wave = a, T = e); a named sign #x is looked up as sg_x; a doubt mark ? is dropped; a group the key lacks gives nothing.
+- Committed copy (`cifra_1118_antes.txt`): f- is looked up as sg_fbar (no value in key v6) and λ as sg_lambda. Corrected copy (`cifra_1118.txt`): as written there (see `transcripcion/correcciones.md`).
+- The translation's cipher part runs from «le repito» to «obligacion» (`transcripcion/traduccion_1118.txt`). The closing signs of f. 252v (N #fbar x) are decoded with the rest; the measure counts only letters of the translation, so output beyond it cannot raise the score.
