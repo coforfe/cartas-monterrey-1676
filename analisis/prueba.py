@@ -40,7 +40,8 @@ def medida(salida, texto):
 
 texto = claro(raiz / 'transcripcion' / f'traduccion_{carta}.txt', desde=desde, hasta=hasta)
 copias = ((f'copy as committed before the translation was read (cifra_{carta}_antes.txt)', f'cifra_{carta}_antes.txt', {'f-': '#fbar', 'λ': '#lambda'}),
-          (f'corrected copy (cifra_{carta}.txt, see correcciones.md)', f'cifra_{carta}.txt', {}))
+          (f'corrected copy (cifra_{carta}.txt, see correcciones.md)' if (raiz / 'transcripcion' / f'cifra_{carta}_antes.txt').exists() else f'copy as committed before the translation was read (cifra_{carta}.txt)', f'cifra_{carta}.txt', {}))
+copias = tuple(c for c in copias if (raiz / 'transcripcion' / c[1]).exists())
 res = {}
 for nombre, fich, nombres in copias:
     gl = grupos(raiz / 'transcripcion' / fich)
