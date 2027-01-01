@@ -24,3 +24,6 @@ Cyphersolver `targets/monterrey1675/verification/key_v6.tsv` (288 entries; the k
 - Measure: letters of the translation's cipher part matched in order by the key's output (`difflib.SequenceMatcher`, autojunk off, sum of matching blocks), divided by the letters of the translation's cipher part.
 - **Control:** the values of key v6 shuffled among its signs, 200 times, seed 1676.
 - **Pass:** at least 0.80 and above every shuffled key. **Refuted:** under 0.60, or not above the best shuffled key. **In between:** weak. Each letter is scored apart; neither score is changed afterwards.
+
+## Change of order (1 January 2027, before any translation's cipher part was read)
+The cipher of 6 April 1676 runs to about 54 lines (f. 147r-v), more than was seen at first. The letter of 18 November is done first and whole (copy, translation, test, reading), and 6 April after it. Key v6 is not ours and is not changed, so reading one translation cannot bias the copy of the other letter's cipher. Everything else stays as written.
