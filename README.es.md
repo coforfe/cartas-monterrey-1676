@@ -8,14 +8,18 @@
 
 **Textos en clave estudiados: 2**, en el tomo 6 de las cartas a Villahermosa (BNE Mss/2413): Loeches, 18 de noviembre de 1676 (f. 252r-v), y Salamanca, 6 de abril de 1676 (f. 147r-v). Los dos están en la cifra de las cartas de Monterrey de 1675 que Cyphersolver ya tiene leída (carpeta `monterrey1675`), no en la cifra toda de números que esa carpeta da para las cartas posteriores.
 
-**Loeches, 18 de noviembre de 1676: hecho.**
-- **Comprobado.** La clave v6 de `monterrey1675`, sin cambiarla, descifra la carta y coincide con su traducción de la época (f. 248r) en **0,835** de las letras (0,826 en la copia anterior a leer la traducción). El mejor de 200 claves barajadas llega a 0,335. La regla, escrita antes: aprobar con 0,80 y por encima de todas las barajadas. **Aprobada** ([prueba](resultados/prueba_1118.md)).
-- Aviso a Cyphersolver: [n.º 5971](https://github.com/dbourdeau/cyphersolver/issues/5971).
-- La carpeta `monterrey1675` decía que no quedaba ninguna carta con traducción sin usar para una prueba así. Esta carta no se usó para hacer la clave.
-- **Dos valores nuevos** para la clave, cada uno en un sitio ([tabla](analisis/valores_nuevos.tsv)): *bez* = continúa y *150* = noticia. 150 estaba en la lista de códigos sin valor de esa carpeta.
-- La cifra dice en dos sitios algo distinto de la traducción de la época: «el mayor: la una por lo que interesa…», donde la traducción pone «el mayor mal», y «al servicio de V.E., sin embargo con la l[…]», que la traducción se salta. Detalle en la [lectura](resultados/lectura_1118.md).
+**Comprobado.** La clave v6 de `monterrey1675`, sin cambiarla, descifra las dos cartas y coincide con sus traducciones de la época. La regla, escrita antes de mirar: aprobar con 0,80 y por encima de las 200 claves barajadas.
 
-**Salamanca, 6 de abril de 1676: en curso.** La cifra ocupa unas 54 líneas. Su traducción parece estar en el f. 144v (imagen 150, izquierda). Por azar se vieron unas diez líneas de esa página antes de copiar la cifra; queda dicho en el [protocolo](resultados/protocolo.md).
+| Carta | Traducción de la época | Letras cotejadas | Medida | Mejor barajada | Resultado |
+|:--|:--|:-:|:-:|:-:|:-:|
+| Loeches, 18-11-1676 (f. 252r-v) | f. 248r | 620 | 0,826 (copia anterior a la traducción); 0,835 (corregida) | 0,335 | **aprobada** |
+| Salamanca, 6-4-1676 (f. 147r-v) | f. 143r-v | 1.002 | 0,864 | 0,344 | **aprobada** |
+
+- Aviso a Cyphersolver: [n.º 5971](https://github.com/dbourdeau/cyphersolver/issues/5971).
+- La carpeta `monterrey1675` decía que no quedaba ninguna carta con traducción sin usar para una prueba así, y que las cartas posteriores de Monterrey iban en una cifra toda de números. Estas dos no se usaron para hacer la clave y van en la cifra de 1675.
+- **Valores nuevos** ([tabla](analisis/valores_nuevos.tsv)): *bez* = continúa (en las dos cartas), *150* = noticia (estaba entre sus códigos sin valor), *111* = Francia, *113* = francés, *214* = después, *207* = aviso, *dum* = Imperio, *gi* = chi, *ga* = cha (en la clave v6, nulo) y el signo unido *3+*, nulo. Salvo *bez*, cada uno sale en un solo sitio.
+- La cifra dice a veces algo distinto de la traducción: en Loeches, «el mayor: la una por lo que interesa…» donde la traducción pone «el mayor mal», y «al servicio de V.E., sin embargo con la l[…]», que la traducción se salta; en Salamanca, «así ahí como Italia» donde la traducción pone «así esto». Detalle en las lecturas: [Loeches](resultados/lectura_1118.md), [Salamanca](resultados/lectura_0406.md).
+- Unas diez líneas de la traducción de Salamanca se vieron por azar antes de copiar su cifra; queda dicho en el [protocolo](resultados/protocolo.md).
 
 ## La lectura de Loeches
 
@@ -23,7 +27,13 @@
 
 Entre corchetes, lo tapado por la encuadernación o por la marca de agua de la imagen, completado con la traducción o el sentido (**no verificado**).
 
-Monterrey, apartado del gobierno y retirado en Loeches, escribe a Villahermosa, gobernador de los Países Bajos, que se queja de que Madrid le abandona: las provincias se pierden y la corte está en letargo.
+## La lectura de Salamanca
+
+> … y al paso que la quedo celebrando con singular alborozo, siento el abandono que V.E. dice se le continúa, siendo la circunstancia que más aumenta el motivo de compadecerle la consideración de lo poco atendidas que son sus representaciones, en tiempo que no se ignoran las grandes prevenciones que hace la Francia principalmente contra esos Estados, y que después del escarmiento del deservicio que ha resultado a la monarquía de la forma del mando en las campañas pasadas, no se trate de soltar a V.E. las manos para que su celo y actividad logren en la próxima venidera los buenos sucesos que solicita con tanto desvelo. [Ma] muy misteriosa considero la aceleración con que franceses publican querer enviar sus plenipotenciarios al lugar del congreso, pues aunque los malos sucesos que se van continuando a la Suecia [en] el Imperio les pudieran inclinar a ello, no tienen para conmigo el crédito de tan compasivos que, reconoci[endo] el mal semblante de nuestros negocios así ahí como en Italia, y sobre todo la poca aplicación que hay en Ma[drid] para remediarlos, quieran acudir a [asiste]ncia ajena, pudiendo ellos lo[gra]r sus conveniencias propi[as] en la continuación de la guerra, para [lo] cual somos los primeros que les facilitamos su intento, pues en la salida de nuestro plenipo[tenci]ario se camina en Madrid tan a pie de plomo como V.E. lo entenderá por los avisos que de allí se le enviaren. [Con] que soy del mismo parecer que V.E. de que nuestros enemigos procurarán [hacerno]s el blanco del odio de nuestros mismos aliados, lo cual [y qui]zá desdichas mayores se puede recelar que pronostica el co[meta] que dicen se vee en Madrid. Yo esto[y] contento de no registrar tan de cerca los pasos que la[s va]n facilitando.
+
+## Las cartas
+
+Monterrey, apartado del gobierno (en Salamanca en abril, retirado en Loeches en noviembre), escribe a Villahermosa, gobernador de los Países Bajos, que se queja de que Madrid le abandona. En abril teme los preparativos de Francia, desconfía de la prisa francesa por mandar plenipotenciarios al congreso (el de Nimega: **inferido**) y culpa a Madrid, que «camina a pie de plomo». En noviembre las provincias se pierden y la corte está «en letargo».
 
 ## Cómo es la clave (de Cyphersolver)
 
@@ -34,12 +44,14 @@ Sílabas escritas que valen otras sílabas (*sa* = ma, *te* = en, *em* = se, *on
 1. Protocolo escrito antes de copiar ([protocolo](resultados/protocolo.md)).
 2. Cifra copiada a mano por la forma de cada signo y guardada en git antes de leer la parte cifrada de la traducción ([copia](transcripcion/cifra_1118_antes.txt)); después, cuatro correcciones mirando otra vez la imagen ([correcciones](transcripcion/correcciones.md)).
 3. Prueba: letras de la traducción que la clave reproduce en orden, frente a 200 claves barajadas ([programa](analisis/prueba.py)).
-4. Lectura con la clave y la traducción, con cada diferencia ([lectura](resultados/lectura_1118.md)).
+4. Lectura con la clave y la traducción, con cada diferencia.
+
+La carta de Loeches se hizo primero y entera; la de Salamanca, después, con el mismo protocolo.
 
 ## Archivos
 
 - `transcripcion/`: copias de la cifra y de la traducción, y correcciones.
-- `analisis/`: programas (`python3 -I analisis/prueba.py . 1118 "le repito" "obligacion"`) y valores nuevos. La clave v6 se usa desde una copia local que no va a git (ver procedencia).
+- `analisis/`: programas (`python3 -I analisis/prueba.py . 1118 "le repito" "obligacion"` y `python3 -I analisis/prueba.py . 0406 "y al" "facilit"`) y valores nuevos. La clave v6 se usa desde una copia local que no va a git (ver procedencia).
 - `resultados/`: protocolo, prueba, descifrados y lectura.
 - Procedencia: [datos/PROCEDENCIA.md](datos/PROCEDENCIA.md). Las imágenes solo se vieron en el visor de la BNE (CC BY 4.0); no se descargó ninguna.
 

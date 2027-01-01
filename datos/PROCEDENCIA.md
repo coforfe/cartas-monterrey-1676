@@ -5,7 +5,7 @@ BNE, Mss/2413, letters to the Duke of Villahermosa, volume 6. Viewer: https://bn
 
 | Letter | Cipher | Translation of the time |
 |:--|:--|:--|
-| Salamanca, 6 April 1676 | f. 147r-v (images 153 R, 154 L) | probably f. 144v (image 150 L), not yet copied |
+| Salamanca, 6 April 1676 | f. 147r-v (images 153 R, 154 L) | f. 143r-v (images 149 R, 150 L) |
 | Loeches, 18 November 1676 | f. 252r-v (images 257 R, 258 L) | f. 248r (image 253 R); f. 248v has only a heading |
 
 ## Key (local copy, not in git)
